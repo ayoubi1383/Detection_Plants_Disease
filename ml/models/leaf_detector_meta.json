@@ -1,0 +1,12 @@
+{
+  "img_size": 224,
+  "leaf_index": 1,
+  "threshold": 0.5,
+  "leaf_recall": 1.0,
+  "nonleaf_reject": 1.0,
+  "accuracy": 1.0,
+  "pos_min": 0.9705,
+  "neg_max": 0.0311,
+  "n_pos": 1000,
+  "n_neg": 1300
+}

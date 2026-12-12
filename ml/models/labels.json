@@ -1,0 +1,130 @@
+{
+  "canonical": {
+    "Apple_Apple_Scab": {
+      "raw": "Apple___Apple_scab",
+      "plant": "Apple",
+      "health": "diseased",
+      "disease_fa": "جرب سیب"
+    },
+    "Apple_Black_Rot": {
+      "raw": "Apple___Black_rot",
+      "plant": "Apple",
+      "health": "diseased",
+      "disease_fa": "پوسیدگی سیاه"
+    },
+    "Apple_Cedar_Apple_Rust": {
+      "raw": "Apple___Cedar_apple_rust",
+      "plant": "Apple",
+      "health": "diseased",
+      "disease_fa": "زنگ سرو-سیب"
+    },
+    "Apple_Healthy": {
+      "raw": "Apple___healthy",
+      "plant": "Apple",
+      "health": "healthy",
+      "disease_fa": "سالم"
+    },
+    "Pepper_Bacterial_Spot": {
+      "raw": "Pepper,_bell___Bacterial_spot",
+      "plant": "Pepper",
+      "health": "diseased",
+      "disease_fa": "لکه باکتریایی"
+    },
+    "Pepper_Healthy": {
+      "raw": "Pepper,_bell___healthy",
+      "plant": "Pepper",
+      "health": "healthy",
+      "disease_fa": "سالم"
+    },
+    "Potato_Early_Blight": {
+      "raw": "Potato___Early_blight",
+      "plant": "Potato",
+      "health": "diseased",
+      "disease_fa": "سوختگی زودرس"
+    },
+    "Potato_Healthy": {
+      "raw": "Potato___healthy",
+      "plant": "Potato",
+      "health": "healthy",
+      "disease_fa": "سالم"
+    },
+    "Potato_Late_Blight": {
+      "raw": "Potato___Late_blight",
+      "plant": "Potato",
+      "health": "diseased",
+      "disease_fa": "سوختگی دیررس"
+    },
+    "Strawberry_Healthy": {
+      "raw": "Strawberry___healthy",
+      "plant": "Strawberry",
+      "health": "healthy",
+      "disease_fa": "سالم"
+    },
+    "Strawberry_Leaf_Scorch": {
+      "raw": "Strawberry___Leaf_scorch",
+      "plant": "Strawberry",
+      "health": "diseased",
+      "disease_fa": "سوختگی برگ"
+    },
+    "Tomato_Bacterial_Spot": {
+      "raw": "Tomato___Bacterial_spot",
+      "plant": "Tomato",
+      "health": "diseased",
+      "disease_fa": "لکه باکتریایی"
+    },
+    "Tomato_Early_Blight": {
+      "raw": "Tomato___Early_blight",
+      "plant": "Tomato",
+      "health": "diseased",
+      "disease_fa": "سوختگی زودرس"
+    },
+    "Tomato_Healthy": {
+      "raw": "Tomato___healthy",
+      "plant": "Tomato",
+      "health": "healthy",
+      "disease_fa": "سالم"
+    },
+    "Tomato_Late_Blight": {
+      "raw": "Tomato___Late_blight",
+      "plant": "Tomato",
+      "health": "diseased",
+      "disease_fa": "سوختگی دیررس"
+    },
+    "Tomato_Leaf_Mold": {
+      "raw": "Tomato___Leaf_Mold",
+      "plant": "Tomato",
+      "health": "diseased",
+      "disease_fa": "کپک برگ"
+    },
+    "Tomato_Mosaic_Virus": {
+      "raw": "Tomato___Tomato_mosaic_virus",
+      "plant": "Tomato",
+      "health": "diseased",
+      "disease_fa": "ویروس موزاییک"
+    },
+    "Tomato_Septoria_Leaf_Spot": {
+      "raw": "Tomato___Septoria_leaf_spot",
+      "plant": "Tomato",
+      "health": "diseased",
+      "disease_fa": "لکه سپتوریایی"
+    },
+    "Tomato_Spider_Mites": {
+      "raw": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "plant": "Tomato",
+      "health": "diseased",
+      "disease_fa": "کنه تارعنکبوتی"
+    },
+    "Tomato_Target_Spot": {
+      "raw": "Tomato___Target_Spot",
+      "plant": "Tomato",
+      "health": "diseased",
+      "disease_fa": "لکه هدفی"
+    },
+    "Tomato_Yellow_Leaf_Curl_Virus": {
+      "raw": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "plant": "Tomato",
+      "health": "diseased",
+      "disease_fa": "ویروس پیچیدگی زرد برگ"
+    }
+  }
+}

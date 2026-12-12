@@ -1,0 +1,16 @@
+# Backend API dependencies (installed into ../MyAiVenv)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pydantic>=2.7
+pydantic-settings>=2.3
+pillow>=10.0
+numpy>=1.26
+
+# Model runtime (TensorFlow/Keras). Required to run the real model;
+# without it the API still starts and serves `status: "demo"`.
+tensorflow>=2.16,<2.21
+
+# Dev / tests
+pytest>=8.0
+httpx>=0.27

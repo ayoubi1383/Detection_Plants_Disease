@@ -1,0 +1,47 @@
+# Plant Disease Detection — ML configuration
+project_name: plant-disease-detection
+seed: 42
+
+data:
+  # Repository-relative paths (all scripts are run from the repo root).
+  root: data
+  train_dir: data/training
+  val_dir: data/validation
+  primary_variant: color          # canonical image set
+  # augment_all  -> use grayscale/segmented as on-the-fly augmentations (recommended)
+  # color_only   -> ignore grayscale/segmented entirely
+  variant_mode: augment_all
+  img_size: 224
+  min_width: 1280                 # proposal §9 recommended input resolution
+  min_height: 720
+  val_split: 0.15                 # internal validation carved out of training/
+  processed_dir: ml/data/processed
+  manifest: ml/data/processed/manifest.csv
+
+model:
+  name: mobilenetv2
+  input_size: 224
+  num_classes: 21
+  dropout: 0.3
+
+train:
+  batch_size: 32
+  epochs_head: 8                  # phase A: train classifier head (base frozen)
+  epochs_finetune: 12             # phase B: fine-tune top of the base
+  lr_head: 0.001
+  lr_finetune: 0.0001
+  fine_tune_layers: 30
+  label_smoothing: 0.1
+  early_stopping_patience: 5
+  reduce_lr_patience: 3
+  oversample_factor_cap: 3        # cap for oversampling scarce classes
+
+paths:
+  models_dir: ml/models
+  reports_dir: ml/reports
+  class_names: ml/models/class_names.json
+  labels_dest: ml/models/labels.json
+  labels_src: ml/configs/labels.json
+
+inference:
+  confidence_threshold: 0.70      # proposal §14
