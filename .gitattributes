@@ -1,0 +1,19 @@
+# Normalize line endings so the project behaves the same on Windows/Linux/macOS.
+* text=auto
+
+# Shell / PowerShell scripts
+*.sh   text eol=lf
+*.ps1  text eol=crlf
+*.bat  text eol=crlf
+
+# Binary artifacts (never touch their bytes)
+*.keras binary
+*.h5    binary
+*.onnx  binary
+*.tflite binary
+*.pdf   binary
+*.xmind binary
+*.ico   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
